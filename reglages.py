@@ -9,7 +9,7 @@
 # COULEUR_1 : le bandeau du titre et la première équipe
 # COULEUR_2 : les buts, la seconde équipe et le radar
 
-TITRE = "Mon tableau de bord"
-EQUIPE = "Marseille"
-COULEUR_1 = "#1B7A45"
-COULEUR_2 = "#FF7A2F"
+TITRE = "Les Matchs de Lyon"
+EQUIPE = "Lyon"
+COULEUR_1 = "navy"
+COULEUR_2 = "gold"
