@@ -1,0 +1,4 @@
+Données : Pappalardo, L. et al. (2019), A public data set of spatio-temporal match events in soccer competitions, Scientific Data 6:236, https://doi.org/10.1038/s41597-019-0247-7
+Source : Wyscout. Ligue 1, saison 2017-2018.
+Licence : Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.fr
+Données modifiées : sélection des matchs, des tirs et d'un match complet, colonnes renommées en français, noms d'équipes raccourcis, minute calculée, minutes jouées estimées ; récupérations, pertes, moyennes et xG calculés pour ce cours.

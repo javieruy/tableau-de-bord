@@ -1,0 +1,381 @@
+match_id,journee,date,domicile,exterieur,buts_dom,buts_ext
+2500691,1,2017-08-04,Monaco,Toulouse,3,2
+2500688,1,2017-08-05,Lyon,Strasbourg,4,0
+2500690,1,2017-08-05,Metz,Guingamp,1,3
+2500692,1,2017-08-05,Montpellier,Caen,1,0
+2500693,1,2017-08-05,Paris SG,Amiens,2,0
+2500694,1,2017-08-05,Saint-Étienne,Nice,1,0
+2500695,1,2017-08-05,Troyes,Rennes,1,1
+2500686,1,2017-08-06,Angers,Bordeaux,2,2
+2500687,1,2017-08-06,Lille,Nantes,3,0
+2500689,1,2017-08-06,Marseille,Dijon,3,0
+2500702,2,2017-08-11,Nice,Troyes,1,2
+2500703,2,2017-08-11,Rennes,Lyon,1,2
+2500696,2,2017-08-12,Amiens,Angers,0,2
+2500697,2,2017-08-12,Bordeaux,Metz,2,0
+2500698,2,2017-08-12,Caen,Saint-Étienne,0,1
+2500701,2,2017-08-12,Nantes,Marseille,0,1
+2500705,2,2017-08-12,Toulouse,Montpellier,1,0
+2500699,2,2017-08-13,Dijon,Monaco,1,4
+2500700,2,2017-08-13,Guingamp,Paris SG,0,3
+2500704,2,2017-08-13,Strasbourg,Lille,3,0
+2500709,3,2017-08-18,Metz,Monaco,0,1
+2500707,3,2017-08-19,Lyon,Bordeaux,3,3
+2500710,3,2017-08-19,Montpellier,Strasbourg,1,1
+2500711,3,2017-08-19,Nice,Guingamp,2,0
+2500713,3,2017-08-19,Rennes,Dijon,2,2
+2500714,3,2017-08-19,Saint-Étienne,Amiens,3,0
+2500715,3,2017-08-19,Troyes,Nantes,0,1
+2500706,3,2017-08-20,Lille,Caen,0,2
+2500708,3,2017-08-20,Marseille,Angers,1,1
+2500712,3,2017-08-20,Paris SG,Toulouse,6,2
+2500724,4,2017-08-25,Paris SG,Saint-Étienne,3,0
+2500716,4,2017-08-26,Amiens,Nice,3,0
+2500718,4,2017-08-26,Bordeaux,Troyes,2,1
+2500719,4,2017-08-26,Caen,Metz,1,0
+2500720,4,2017-08-26,Dijon,Montpellier,2,1
+2500723,4,2017-08-26,Nantes,Lyon,0,0
+2500725,4,2017-08-26,Toulouse,Rennes,3,2
+2500717,4,2017-08-27,Angers,Lille,1,1
+2500721,4,2017-08-27,Guingamp,Strasbourg,2,0
+2500722,4,2017-08-27,Monaco,Marseille,6,1
+2500727,5,2017-09-08,Lille,Bordeaux,0,0
+2500730,5,2017-09-08,Metz,Paris SG,1,5
+2500726,5,2017-09-09,Caen,Dijon,2,1
+2500731,5,2017-09-09,Montpellier,Nantes,0,1
+2500732,5,2017-09-09,Nice,Monaco,4,0
+2500734,5,2017-09-09,Strasbourg,Amiens,0,1
+2500735,5,2017-09-09,Troyes,Toulouse,0,0
+2500728,5,2017-09-10,Lyon,Guingamp,2,1
+2500729,5,2017-09-10,Marseille,Rennes,1,3
+2500733,5,2017-09-10,Saint-Étienne,Angers,1,1
+2500744,6,2017-09-15,Toulouse,Bordeaux,0,1
+2500738,6,2017-09-16,Dijon,Saint-Étienne,0,1
+2500739,6,2017-09-16,Guingamp,Lille,1,0
+2500740,6,2017-09-16,Monaco,Strasbourg,3,0
+2500741,6,2017-09-16,Nantes,Caen,1,0
+2500745,6,2017-09-16,Troyes,Montpellier,0,1
+2500736,6,2017-09-17,Amiens,Marseille,0,2
+2500737,6,2017-09-17,Angers,Metz,0,1
+2500742,6,2017-09-17,Paris SG,Lyon,2,0
+2500743,6,2017-09-17,Rennes,Nice,0,1
+2500748,7,2017-09-22,Lille,Monaco,0,4
+2500753,7,2017-09-22,Nice,Angers,2,2
+2500746,7,2017-09-23,Bordeaux,Guingamp,3,1
+2500747,7,2017-09-23,Caen,Amiens,1,0
+2500749,7,2017-09-23,Lyon,Dijon,3,3
+2500751,7,2017-09-23,Metz,Troyes,0,1
+2500752,7,2017-09-23,Montpellier,Paris SG,0,0
+2500750,7,2017-09-24,Marseille,Toulouse,2,0
+2500754,7,2017-09-24,Saint-Étienne,Rennes,2,2
+2500755,7,2017-09-24,Strasbourg,Nantes,1,2
+2500760,8,2017-09-29,Monaco,Montpellier,1,1
+2500758,8,2017-09-30,Dijon,Strasbourg,1,1
+2500759,8,2017-09-30,Guingamp,Toulouse,1,1
+2500761,8,2017-09-30,Nantes,Metz,1,0
+2500763,8,2017-09-30,Paris SG,Bordeaux,6,2
+2500764,8,2017-09-30,Rennes,Caen,0,1
+2500757,8,2017-10-01,Angers,Lyon,3,3
+2500762,8,2017-10-01,Nice,Marseille,2,4
+2500765,8,2017-10-01,Troyes,Saint-Étienne,2,1
+2500771,9,2017-10-13,Lyon,Monaco,3,2
+2500767,9,2017-10-14,Caen,Angers,0,2
+2500768,9,2017-10-14,Dijon,Paris SG,1,2
+2500769,9,2017-10-14,Guingamp,Rennes,2,0
+2500770,9,2017-10-14,Lille,Troyes,2,2
+2500773,9,2017-10-14,Saint-Étienne,Metz,3,1
+2500775,9,2017-10-14,Toulouse,Amiens,1,0
+2500766,9,2017-10-15,Bordeaux,Nantes,1,1
+2500772,9,2017-10-15,Montpellier,Nice,2,0
+2500774,9,2017-10-15,Strasbourg,Marseille,3,3
+2500784,10,2017-10-20,Saint-Étienne,Montpellier,0,1
+2500776,10,2017-10-21,Amiens,Bordeaux,1,0
+2500777,10,2017-10-21,Angers,Toulouse,0,1
+2500779,10,2017-10-21,Metz,Dijon,1,2
+2500780,10,2017-10-21,Monaco,Caen,2,0
+2500781,10,2017-10-21,Nantes,Guingamp,2,1
+2500783,10,2017-10-21,Rennes,Lille,1,0
+2500778,10,2017-10-22,Marseille,Paris SG,2,2
+2500782,10,2017-10-22,Nice,Strasbourg,1,2
+2500785,10,2017-10-22,Troyes,Lyon,0,5
+2500793,11,2017-10-27,Paris SG,Nice,3,0
+2500786,11,2017-10-28,Bordeaux,Monaco,0,2
+2500787,11,2017-10-28,Caen,Troyes,1,0
+2500788,11,2017-10-28,Dijon,Nantes,1,0
+2500789,11,2017-10-28,Guingamp,Amiens,1,1
+2500792,11,2017-10-28,Montpellier,Rennes,0,1
+2500794,11,2017-10-28,Strasbourg,Angers,2,2
+2500790,11,2017-10-29,Lille,Marseille,0,1
+2500791,11,2017-10-29,Lyon,Metz,2,0
+2500795,11,2017-10-29,Toulouse,Saint-Étienne,0,0
+2500803,12,2017-11-03,Rennes,Bordeaux,1,0
+2500796,12,2017-11-04,Angers,Paris SG,0,5
+2500799,12,2017-11-04,Monaco,Guingamp,6,0
+2500800,12,2017-11-04,Montpellier,Amiens,1,1
+2500801,12,2017-11-04,Nantes,Toulouse,2,1
+2500805,12,2017-11-04,Troyes,Strasbourg,3,0
+2500797,12,2017-11-05,Marseille,Caen,5,0
+2500798,12,2017-11-05,Metz,Lille,0,3
+2500802,12,2017-11-05,Nice,Dijon,1,0
+2500804,12,2017-11-05,Saint-Étienne,Lyon,0,5
+2500806,13,2017-11-17,Amiens,Monaco,1,1
+2500811,13,2017-11-17,Lille,Saint-Étienne,3,1
+2500809,13,2017-11-18,Dijon,Troyes,3,1
+2500810,13,2017-11-18,Guingamp,Angers,1,1
+2500813,13,2017-11-18,Paris SG,Nantes,4,1
+2500814,13,2017-11-18,Strasbourg,Rennes,2,1
+2500815,13,2017-11-18,Toulouse,Metz,0,0
+2500807,13,2017-11-19,Bordeaux,Marseille,1,1
+2500808,13,2017-11-19,Caen,Nice,1,1
+2500812,13,2017-11-19,Lyon,Montpellier,0,0
+2500756,8,2017-11-20,Amiens,Lille,3,0
+2500824,14,2017-11-24,Saint-Étienne,Strasbourg,2,2
+2500816,14,2017-11-25,Caen,Bordeaux,1,0
+2500817,14,2017-11-25,Dijon,Toulouse,3,1
+2500819,14,2017-11-25,Metz,Amiens,0,2
+2500821,14,2017-11-25,Montpellier,Lille,3,0
+2500823,14,2017-11-25,Rennes,Nantes,2,1
+2500825,14,2017-11-25,Troyes,Angers,3,0
+2500818,14,2017-11-26,Marseille,Guingamp,1,0
+2500820,14,2017-11-26,Monaco,Paris SG,1,2
+2500822,14,2017-11-26,Nice,Lyon,0,5
+2500826,15,2017-11-28,Amiens,Dijon,2,1
+2500828,15,2017-11-28,Bordeaux,Saint-Étienne,3,0
+2500834,15,2017-11-28,Strasbourg,Caen,0,0
+2500827,15,2017-11-29,Angers,Rennes,1,2
+2500829,15,2017-11-29,Guingamp,Montpellier,0,0
+2500830,15,2017-11-29,Lyon,Lille,1,2
+2500831,15,2017-11-29,Metz,Marseille,0,3
+2500832,15,2017-11-29,Nantes,Monaco,1,0
+2500833,15,2017-11-29,Paris SG,Troyes,2,0
+2500835,15,2017-11-29,Toulouse,Nice,1,2
+2500837,16,2017-12-01,Dijon,Bordeaux,3,2
+2500838,16,2017-12-02,Lille,Toulouse,1,0
+2500839,16,2017-12-02,Monaco,Angers,1,0
+2500841,16,2017-12-02,Nice,Metz,3,1
+2500842,16,2017-12-02,Rennes,Amiens,2,0
+2500844,16,2017-12-02,Strasbourg,Paris SG,2,1
+2500845,16,2017-12-02,Troyes,Guingamp,0,1
+2500836,16,2017-12-03,Caen,Lyon,1,2
+2500840,16,2017-12-03,Montpellier,Marseille,1,1
+2500843,16,2017-12-03,Saint-Étienne,Nantes,1,1
+2500848,17,2017-12-08,Bordeaux,Strasbourg,0,3
+2500847,17,2017-12-09,Angers,Montpellier,1,1
+2500849,17,2017-12-09,Guingamp,Dijon,4,0
+2500851,17,2017-12-09,Metz,Rennes,1,1
+2500852,17,2017-12-09,Monaco,Troyes,3,2
+2500854,17,2017-12-09,Paris SG,Lille,3,1
+2500855,17,2017-12-09,Toulouse,Caen,2,0
+2500846,17,2017-12-10,Amiens,Lyon,1,2
+2500850,17,2017-12-10,Marseille,Saint-Étienne,3,0
+2500853,17,2017-12-10,Nantes,Nice,1,2
+2500863,18,2017-12-15,Saint-Étienne,Monaco,0,4
+2500856,18,2017-12-16,Caen,Guingamp,0,0
+2500857,18,2017-12-16,Dijon,Lille,3,0
+2500859,18,2017-12-16,Montpellier,Metz,1,3
+2500862,18,2017-12-16,Rennes,Paris SG,1,4
+2500864,18,2017-12-16,Strasbourg,Toulouse,2,1
+2500865,18,2017-12-16,Troyes,Amiens,1,0
+2500858,18,2017-12-17,Lyon,Marseille,2,0
+2500860,18,2017-12-17,Nantes,Angers,1,0
+2500861,18,2017-12-17,Nice,Bordeaux,1,0
+2500866,19,2017-12-20,Amiens,Nantes,0,1
+2500867,19,2017-12-20,Angers,Dijon,2,1
+2500868,19,2017-12-20,Bordeaux,Montpellier,0,2
+2500869,19,2017-12-20,Guingamp,Saint-Étienne,2,1
+2500870,19,2017-12-20,Lille,Nice,1,1
+2500871,19,2017-12-20,Marseille,Troyes,3,1
+2500872,19,2017-12-20,Metz,Strasbourg,3,0
+2500873,19,2017-12-20,Monaco,Rennes,2,1
+2500874,19,2017-12-20,Paris SG,Caen,3,1
+2500875,19,2017-12-20,Toulouse,Lyon,1,2
+2500884,20,2018-01-12,Strasbourg,Guingamp,0,2
+2500876,20,2018-01-13,Caen,Lille,0,1
+2500877,20,2018-01-13,Dijon,Metz,1,1
+2500879,20,2018-01-13,Montpellier,Monaco,0,0
+2500881,20,2018-01-13,Nice,Amiens,1,0
+2500882,20,2018-01-13,Rennes,Marseille,0,3
+2500885,20,2018-01-13,Troyes,Bordeaux,0,1
+2500878,20,2018-01-14,Lyon,Angers,1,1
+2500880,20,2018-01-14,Nantes,Paris SG,0,1
+2500883,20,2018-01-14,Saint-Étienne,Toulouse,2,0
+2500888,21,2018-01-16,Bordeaux,Caen,0,2
+2500891,21,2018-01-16,Marseille,Strasbourg,2,0
+2500893,21,2018-01-16,Monaco,Nice,2,2
+2500886,21,2018-01-17,Amiens,Montpellier,1,1
+2500887,21,2018-01-17,Angers,Troyes,3,1
+2500889,21,2018-01-17,Guingamp,Lyon,0,2
+2500890,21,2018-01-17,Lille,Rennes,1,2
+2500892,21,2018-01-17,Metz,Saint-Étienne,3,0
+2500894,21,2018-01-17,Paris SG,Dijon,8,0
+2500895,21,2018-01-17,Toulouse,Nantes,1,1
+2500897,22,2018-01-19,Caen,Marseille,0,2
+2500896,22,2018-01-20,Amiens,Guingamp,3,1
+2500900,22,2018-01-20,Montpellier,Toulouse,2,1
+2500901,22,2018-01-20,Nantes,Bordeaux,0,1
+2500903,22,2018-01-20,Rennes,Angers,1,0
+2500904,22,2018-01-20,Strasbourg,Dijon,3,2
+2500905,22,2018-01-20,Troyes,Lille,1,0
+2500898,22,2018-01-21,Lyon,Paris SG,2,1
+2500899,22,2018-01-21,Monaco,Metz,3,1
+2500902,22,2018-01-21,Nice,Saint-Étienne,1,0
+2500908,23,2018-01-26,Dijon,Rennes,2,1
+2500906,23,2018-01-27,Angers,Amiens,1,0
+2500909,23,2018-01-27,Guingamp,Nantes,0,3
+2500912,23,2018-01-27,Metz,Nice,2,1
+2500913,23,2018-01-27,Paris SG,Montpellier,4,0
+2500914,23,2018-01-27,Saint-Étienne,Caen,2,1
+2500915,23,2018-01-27,Toulouse,Troyes,1,0
+2500907,23,2018-01-28,Bordeaux,Lyon,3,1
+2500910,23,2018-01-28,Lille,Strasbourg,2,1
+2500911,23,2018-01-28,Marseille,Monaco,2,2
+2500919,24,2018-02-02,Marseille,Metz,6,3
+2500916,24,2018-02-03,Amiens,Saint-Étienne,0,2
+2500918,24,2018-02-03,Lille,Paris SG,0,3
+2500921,24,2018-02-03,Montpellier,Angers,2,1
+2500922,24,2018-02-03,Nice,Toulouse,0,1
+2500924,24,2018-02-03,Strasbourg,Bordeaux,0,2
+2500917,24,2018-02-04,Caen,Nantes,3,2
+2500920,24,2018-02-04,Monaco,Lyon,3,2
+2500923,24,2018-02-04,Rennes,Guingamp,0,1
+2500933,25,2018-02-09,Saint-Étienne,Marseille,2,2
+2500926,25,2018-02-10,Angers,Monaco,0,4
+2500927,25,2018-02-10,Bordeaux,Amiens,3,2
+2500928,25,2018-02-10,Dijon,Nice,3,2
+2500929,25,2018-02-10,Guingamp,Caen,0,0
+2500931,25,2018-02-10,Metz,Montpellier,0,1
+2500935,25,2018-02-10,Toulouse,Paris SG,0,1
+2500930,25,2018-02-11,Lyon,Rennes,0,2
+2500932,25,2018-02-11,Nantes,Lille,2,2
+2500934,25,2018-02-11,Strasbourg,Troyes,2,1
+2500941,26,2018-02-16,Monaco,Dijon,4,0
+2500936,26,2018-02-17,Amiens,Toulouse,0,0
+2500937,26,2018-02-17,Angers,Saint-Étienne,0,1
+2500938,26,2018-02-17,Caen,Rennes,2,2
+2500942,26,2018-02-17,Montpellier,Guingamp,1,1
+2500944,26,2018-02-17,Paris SG,Strasbourg,5,2
+2500945,26,2018-02-17,Troyes,Metz,1,0
+2500939,26,2018-02-18,Lille,Lyon,2,2
+2500940,26,2018-02-18,Marseille,Bordeaux,1,0
+2500943,26,2018-02-18,Nice,Nantes,1,1
+2500925,24,2018-02-20,Troyes,Dijon,0,0
+2500954,27,2018-02-23,Strasbourg,Montpellier,0,0
+2500947,27,2018-02-24,Dijon,Caen,2,0
+2500948,27,2018-02-24,Guingamp,Metz,2,2
+2500949,27,2018-02-24,Lille,Angers,1,2
+2500951,27,2018-02-24,Nantes,Amiens,0,1
+2500953,27,2018-02-24,Rennes,Troyes,2,0
+2500955,27,2018-02-24,Toulouse,Monaco,3,3
+2500946,27,2018-02-25,Bordeaux,Nice,0,0
+2500950,27,2018-02-25,Lyon,Saint-Étienne,1,1
+2500952,27,2018-02-25,Paris SG,Marseille,3,0
+2500961,28,2018-03-02,Monaco,Bordeaux,2,1
+2500963,28,2018-03-02,Nice,Lille,2,1
+2500956,28,2018-03-03,Amiens,Rennes,0,2
+2500957,28,2018-03-03,Angers,Guingamp,3,0
+2500960,28,2018-03-03,Metz,Toulouse,1,1
+2500964,28,2018-03-03,Saint-Étienne,Dijon,2,2
+2500965,28,2018-03-03,Troyes,Paris SG,0,2
+2500958,28,2018-03-04,Caen,Strasbourg,2,0
+2500959,28,2018-03-04,Marseille,Nantes,1,1
+2500962,28,2018-03-04,Montpellier,Lyon,1,1
+2500974,29,2018-03-09,Strasbourg,Monaco,1,3
+2500966,29,2018-03-10,Bordeaux,Angers,0,0
+2500967,29,2018-03-10,Dijon,Amiens,1,1
+2500969,29,2018-03-10,Lille,Montpellier,1,1
+2500971,29,2018-03-10,Nantes,Troyes,1,0
+2500972,29,2018-03-10,Paris SG,Metz,5,0
+2500973,29,2018-03-10,Rennes,Saint-Étienne,1,1
+2500968,29,2018-03-11,Guingamp,Nice,2,5
+2500970,29,2018-03-11,Lyon,Caen,1,0
+2500975,29,2018-03-11,Toulouse,Marseille,1,2
+2500992,31,2018-03-14,Paris SG,Angers,2,1
+2500981,30,2018-03-16,Monaco,Lille,2,1
+2500976,30,2018-03-17,Amiens,Troyes,1,1
+2500977,30,2018-03-17,Angers,Caen,3,0
+2500978,30,2018-03-17,Bordeaux,Rennes,0,2
+2500982,30,2018-03-17,Montpellier,Dijon,2,2
+2500985,30,2018-03-17,Toulouse,Strasbourg,2,2
+2500979,30,2018-03-18,Marseille,Lyon,2,3
+2500980,30,2018-03-18,Metz,Nantes,1,1
+2500983,30,2018-03-18,Nice,Paris SG,1,2
+2500984,30,2018-03-18,Saint-Étienne,Guingamp,2,0
+2500987,31,2018-03-31,Dijon,Marseille,1,3
+2500986,31,2018-04-01,Caen,Montpellier,1,3
+2500988,31,2018-04-01,Guingamp,Bordeaux,2,1
+2500989,31,2018-04-01,Lille,Amiens,0,1
+2500990,31,2018-04-01,Lyon,Toulouse,2,0
+2500991,31,2018-04-01,Nantes,Saint-Étienne,0,3
+2500994,31,2018-04-01,Strasbourg,Metz,2,2
+2500995,31,2018-04-01,Troyes,Nice,0,2
+2500993,31,2018-04-04,Rennes,Monaco,1,1
+2501004,32,2018-04-06,Saint-Étienne,Paris SG,1,1
+2500996,32,2018-04-07,Amiens,Caen,3,0
+2500997,32,2018-04-07,Angers,Strasbourg,1,1
+2500998,32,2018-04-07,Bordeaux,Lille,2,1
+2500999,32,2018-04-07,Guingamp,Troyes,4,0
+2501002,32,2018-04-07,Monaco,Nantes,2,1
+2501005,32,2018-04-07,Toulouse,Dijon,0,1
+2501000,32,2018-04-08,Marseille,Montpellier,0,0
+2501001,32,2018-04-08,Metz,Lyon,0,5
+2501003,32,2018-04-08,Nice,Rennes,1,1
+2501006,33,2018-04-13,Angers,Nice,1,1
+2501008,33,2018-04-14,Lille,Guingamp,2,2
+2501009,33,2018-04-14,Lyon,Amiens,3,0
+2501011,33,2018-04-14,Nantes,Dijon,1,1
+2501013,33,2018-04-14,Rennes,Metz,1,2
+2501014,33,2018-04-14,Strasbourg,Saint-Étienne,0,1
+2501010,33,2018-04-15,Montpellier,Bordeaux,1,3
+2501012,33,2018-04-15,Paris SG,Monaco,7,1
+2501015,33,2018-04-15,Troyes,Marseille,2,3
+2501018,34,2018-04-20,Dijon,Lyon,2,5
+2501022,34,2018-04-20,Nantes,Rennes,1,1
+2501016,34,2018-04-21,Amiens,Strasbourg,3,1
+2501019,34,2018-04-21,Guingamp,Monaco,3,1
+2501020,34,2018-04-21,Marseille,Lille,5,1
+2501021,34,2018-04-21,Metz,Caen,1,1
+2501025,34,2018-04-21,Toulouse,Angers,2,0
+2501017,34,2018-04-22,Bordeaux,Paris SG,0,1
+2501023,34,2018-04-22,Nice,Montpellier,1,0
+2501024,34,2018-04-22,Saint-Étienne,Troyes,2,1
+2501007,33,2018-04-25,Caen,Toulouse,0,0
+2501031,35,2018-04-27,Montpellier,Saint-Étienne,0,1
+2501027,35,2018-04-28,Bordeaux,Dijon,3,1
+2501028,35,2018-04-28,Lille,Metz,3,1
+2501029,35,2018-04-28,Lyon,Nantes,2,0
+2501030,35,2018-04-28,Monaco,Amiens,0,0
+2501034,35,2018-04-28,Strasbourg,Nice,1,1
+2501035,35,2018-04-28,Troyes,Caen,3,1
+2501026,35,2018-04-29,Angers,Marseille,1,1
+2501032,35,2018-04-29,Paris SG,Guingamp,2,2
+2501033,35,2018-04-29,Rennes,Toulouse,2,1
+2501036,36,2018-05-04,Amiens,Paris SG,2,2
+2501037,36,2018-05-06,Caen,Monaco,1,2
+2501038,36,2018-05-06,Dijon,Guingamp,3,1
+2501039,36,2018-05-06,Lyon,Troyes,3,0
+2501040,36,2018-05-06,Marseille,Nice,2,1
+2501041,36,2018-05-06,Metz,Angers,1,2
+2501042,36,2018-05-06,Nantes,Montpellier,0,2
+2501043,36,2018-05-06,Rennes,Strasbourg,2,1
+2501044,36,2018-05-06,Saint-Étienne,Bordeaux,1,3
+2501045,36,2018-05-06,Toulouse,Lille,2,3
+2501049,37,2018-05-11,Guingamp,Marseille,3,3
+2501046,37,2018-05-12,Amiens,Metz,2,0
+2501047,37,2018-05-12,Angers,Nantes,0,2
+2501048,37,2018-05-12,Bordeaux,Toulouse,4,2
+2501050,37,2018-05-12,Lille,Dijon,2,1
+2501051,37,2018-05-12,Monaco,Saint-Étienne,1,0
+2501052,37,2018-05-12,Montpellier,Troyes,1,1
+2501053,37,2018-05-12,Nice,Caen,4,1
+2501054,37,2018-05-12,Paris SG,Rennes,0,2
+2501055,37,2018-05-12,Strasbourg,Lyon,3,2
+2501056,38,2018-05-19,Caen,Paris SG,0,0
+2501057,38,2018-05-19,Dijon,Angers,2,1
+2501058,38,2018-05-19,Lyon,Nice,3,2
+2501059,38,2018-05-19,Marseille,Amiens,2,1
+2501060,38,2018-05-19,Metz,Bordeaux,0,4
+2501061,38,2018-05-19,Nantes,Strasbourg,1,0
+2501062,38,2018-05-19,Rennes,Montpellier,1,1
+2501063,38,2018-05-19,Saint-Étienne,Lille,5,0
+2501064,38,2018-05-19,Toulouse,Guingamp,2,1
+2501065,38,2018-05-19,Troyes,Monaco,0,3
